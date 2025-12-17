@@ -1,0 +1,7 @@
+inputfile: '/media/sf_VMShare/subreqslicing/TDP_CRDC_Submission_Request_Template_v3.5_12172025.xlsx'
+outputdir: '/media/sf_VMShare/subreqslicing/'
+pages:
+  - 'PI and Contact'
+  - 'Program and Study'
+  - 'Data Access and Disease'
+  - 'Data Types'
